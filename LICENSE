@@ -1,0 +1,19 @@
+Copyright notice and disclaimer
+================================
+
+All files in this repository are property of their respective copyright owners,
+and are made available here in the interest of preservation.
+
+There is no warranty of any sort, to the extent allowed by applicable law.
+
+Inclusion of a ROM in this repository does not grant any license to redistribute,
+reverse engineer, or use it beyond what the applicable law of your jurisdiction
+permits. If you are a rights holder and want a file removed, open an issue in this
+repository and it will be handled promptly.
+
+The LegendBox emulator itself is licensed under the GNU General Public License
+version 2 or later. That license does NOT cover the ROM contents of this
+repository; they remain the property of their respective owners.
+
+The Bochs VBE BIOS originates from https://github.com/bochs-emu/VGABIOS and is
+distributed under the LGPLv2.1.
